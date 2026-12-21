@@ -16,3 +16,6 @@ LinkedIn: https://www.linkedin.com/in/priyanka-yadav-140ba1230/
 Analysis Consultant · Healthcare Consultant · Clinical Research Associate · Research Analyst · Regulatory Associate
 
 Delhi NCR · Open across India · Immediate joining
+
+## Projects
+- [Power BI AMR Dashboard](powerbi-amr-dashboard/) — illustrated dashboard with bar, donut and line graphs
