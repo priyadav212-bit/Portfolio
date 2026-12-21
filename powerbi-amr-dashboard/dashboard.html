@@ -8,4 +8,22 @@
 <div class="bar"><span>E. coli</span><div class="track"><div class="fill" style="width:12%"></div></div><b>12%</b></div>
 <div class="bar"><span>Other organisms</span><div class="track"><div class="fill" style="width:16%"></div></div><b>16%</b></div></div>
 <div class="panel"><h2>Insight for decision-makers</h2><p>Over half of isolates are multidrug-resistant. Empirical therapy should be guided by local antibiogram data: carbapenems and piperacillin-tazobactam for Gram-negative cover; vancomycin and linezolid for Gram-positive cover, with stewardship review.</p><p>DAX: MDR % = DIVIDE(CALCULATE(COUNTROWS(Data), Data[resistance]="MDR"), COUNTROWS(Data))</p></div>
+<div class="panel"><h2>Graphs</h2>
+<svg viewBox="0 0 640 280" width="100%"><rect width="640" height="280" fill="#fffaf0" rx="18"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#14201c">Organism share (%)</text>
+<g font-size="14" fill="#14201c"><text x="24" y="78">Pseudomonas</text><rect x="150" y="62" width="350" height="22" rx="11" fill="#14532d"/><text x="512" y="78">35%</text>
+<text x="24" y="118">Klebsiella</text><rect x="150" y="102" width="230" height="22" rx="11" fill="#2e7d5b"/><text x="392" y="118">23%</text>
+<text x="24" y="158">S. aureus</text><rect x="150" y="142" width="140" height="22" rx="11" fill="#e0a458"/><text x="302" y="158">14%</text>
+<text x="24" y="198">E. coli</text><rect x="150" y="182" width="120" height="22" rx="11" fill="#7ed3a6"/><text x="282" y="198">12%</text>
+<text x="24" y="238">Others</text><rect x="150" y="222" width="160" height="22" rx="11" fill="#8aa79a"/><text x="322" y="238">16%</text></g></svg>
+<svg viewBox="0 0 640 300" width="100%" style="margin-top:16px"><rect width="640" height="300" fill="#fffaf0" rx="18"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#14201c">Resistance donut</text>
+<circle cx="170" cy="160" r="90" fill="none" stroke="#e5d9c3" stroke-width="42"/>
+<circle cx="170" cy="160" r="90" fill="none" stroke="#b91c1c" stroke-width="42" stroke-dasharray="291 565" transform="rotate(-90 170 160)"/>
+<text x="135" y="168" font-size="30" font-weight="800" fill="#14201c">51.4%</text><text x="300" y="140" font-size="18" fill="#14201c">Multidrug-resistant</text><text x="300" y="172" font-size="18" fill="#14201c">Non-MDR 48.6%</text></svg>
+<svg viewBox="0 0 640 300" width="100%" style="margin-top:16px"><rect width="640" height="300" fill="#fffaf0" rx="18"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#14201c">Age-group trend (illustrative)</text>
+<polyline points="60,230 160,190 260,130 360,80 460,110 560,170" fill="none" stroke="#14532d" stroke-width="5"/>
+<g fill="#e0a458"><circle cx="60" cy="230" r="8"/><circle cx="160" cy="190" r="8"/><circle cx="260" cy="130" r="8"/><circle cx="360" cy="80" r="8"/><circle cx="460" cy="110" r="8"/><circle cx="560" cy="170" r="8"/></g>
+<g font-size="14" fill="#14201c"><text x="40" y="265">30s</text><text x="140" y="265">40s</text><text x="240" y="265">50s</text><text x="330" y="265">60–70 peak</text><text x="440" y="265">70s</text><text x="540" y="265">80+</text></g></svg></div>
 </body></html>
