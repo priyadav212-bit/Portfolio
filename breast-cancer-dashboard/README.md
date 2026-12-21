@@ -15,4 +15,6 @@ Source: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnosti
 Load wdbc.csv, clean in Power Query, DAX: Malignant % = DIVIDE(CALCULATE(COUNTROWS(Data),Data[diagnosis]="M"),COUNTROWS(Data)); visuals KPI cards, donut diagnosis, bar mean features by diagnosis, scatter radius vs area, slicers.
 
 ## Excel dashboard
-`excel_dashboard.xlsx` contains Dashboard sheet with KPI table and bar chart, plus Data sheet.
+Excel dashboard file and visual dashboard image are in this project folder. `excel_dashboard.xlsx` contains Dashboard sheet with KPI table and bar chart, plus Data sheet.
+
+![Visual dashboard](dashboard.png)
