@@ -1,20 +1,26 @@
-# Breast Cancer Wisconsin Diagnostic — Power BI & Excel Dashboard
+# Breast Cancer Diagnostic Dashboard
 
-By Priyanka Yadav, Analysis Consultant
-Dataset: UCI Machine Learning Repository, Breast Cancer Wisconsin (Diagnostic), 569 cases, 30 features, no missing values.
-Source: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
+By Priyanka Yadav — Life Sciences & Healthcare Analysis
 
-## Key findings
-- Benign: 357 cases (62.7%); Malignant: 212 cases (37.3%)
-- Mean radius: benign 12.15 vs malignant 17.46
-- Mean texture: benign 17.91 vs malignant 21.60
-- Mean area: benign 462.79 vs malignant 978.38
-- Malignant nuclei are larger and more irregular — radius, perimeter, area and concave points separate classes strongly.
+An interactive diagnostic-analytics dashboard built on the UCI Breast Cancer Wisconsin (Diagnostic) dataset: 569 samples, each described by 30 measurements of cell nuclei. Built for learning and portfolio use; it is not a clinical tool.
 
-## Power BI build
-Load wdbc.csv, clean in Power Query, DAX: Malignant % = DIVIDE(CALCULATE(COUNTROWS(Data),Data[diagnosis]="M"),COUNTROWS(Data)); visuals KPI cards, donut diagnosis, bar mean features by diagnosis, scatter radius vs area, slicers.
+**Open the dashboard:** [`dashboard.html`](dashboard.html) — download it and open it in a browser, or view it through GitHub Pages / an HTML preview. It works like a Power BI health-data dashboard, with filters and slicer-style controls.
 
-## Excel dashboard
-Excel dashboard file and visual dashboard image are in this project folder. `excel_dashboard.xlsx` contains Dashboard sheet with KPI table and bar chart, plus Data sheet.
+## What it shows
+- **Overview** — diagnosis split (benign 357 / 62.7%, malignant 212 / 37.3%) and samples by tumour size band, filterable by diagnosis and size.
+- **What separates the groups** — the most discriminating cell-nucleus features (rank test on all 569 samples) and a two-feature comparison scatter. Malignant nuclei are larger and more irregular: mean radius 17.46 vs 12.15, mean area 978 vs 463.
+- **Model performance** — models fitted on 455 samples and scored on 114 held-out samples they had never seen; best model (logistic regression on 6 features, threshold tuned for about 95% sensitivity) shown as a confusion matrix, with permutation feature importance.
+- **Threshold explorer** — drag a test cut-off and watch sensitivity trade off against specificity. A single-feature test showed 86.8% sensitivity on the data used to set its threshold but only 81.0% on held-out samples: judge a test on data it has not seen.
 
-![Visual dashboard](dashboard.png)
+## Honest limitations
+- The held-out set is small (42 malignant cases), so one missed case moves sensitivity by about 2.4 points.
+- The data dates from the 1990s, comes from one source, and has no patient or clinical context.
+- The 6 model features were chosen after exploring all the data, so that result is slightly optimistic.
+- Validate on an independent, larger dataset before any real-world use.
+
+## Data
+- UCI Machine Learning Repository, Breast Cancer Wisconsin (Diagnostic): https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
+- `wdbc.csv` in this folder is the dataset used (569 cases, 30 features, no missing values).
+
+## Skills demonstrated
+Healthcare data analysis, KPI/dashboard design, feature comparison, train/test validation, sensitivity–specificity trade-offs, and clear communication of limitations for a non-technical audience. The same analysis can be rebuilt in Power BI (Power Query + DAX) or Excel from `wdbc.csv`.
