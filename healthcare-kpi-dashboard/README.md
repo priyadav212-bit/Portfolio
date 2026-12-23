@@ -1,12 +1,12 @@
-# Healthcare Performance Analytics Dashboard | Power BI, Excel, SQL Concepts, ETL
+# Healthcare Performance Analytics Dashboard | Excel & Power BI Concepts
 
 By Priyanka Yadav — Analysis Consultant, Life Sciences & Healthcare
 
-End-to-end healthcare operations analytics project modelled on laboratory and clinical data:
-- ETL: data cleaning, validation, anomaly checks
-- Data model: star schema (Fact Samples, Dim Organism, Dim Date, Dim Department)
-- Power BI: DAX KPI measures, drill-downs, slicers
-- Excel: pivot tables, KPI tracker, conditional formatting
+Healthcare operations analytics design modelled on laboratory and clinical data (concepts and build guide; Excel/Power BI skills in progress):
+- Data preparation: cleaning, validation and anomaly checks
+- Data-model design: star schema (Fact Samples, Dim Organism, Dim Date, Dim Department)
+- Power BI build guide: DAX KPI measures, drill-downs, slicers
+- Excel: KPI tracker and conditional formatting; pivot tables in progress
 - KPIs: sample volume, positivity rate, MDR %, turnaround time, data accuracy
 - Impact framing: faster reporting, audit-ready KPI reporting, operational bottleneck visibility
 

@@ -1,4 +1,4 @@
-# Hospital KPI Dashboard — Power BI & Excel
+# Hospital KPI Dashboard — Excel (Power BI Build Guide)
 
 **By Priyanka Yadav, Analysis Consultant**
 
@@ -6,7 +6,7 @@ A healthcare operations dashboard answering one manager's question: *where is pa
 
 > Data note: synthetic practice dataset (12 months × 5 departments = 60 rows), built to demonstrate dashboard design and KPI analysis. It is not data from any real hospital.
 
-![Hospital KPI visual dashboard — KPI cards, patient volume by department, monthly trend, workload-share donut, turnaround and positivity charts, and manager insights](https://priyanka-yadav-portfolio-phi.vercel.app/hospital-kpi-dashboard/dashboard.png)
+![Hospital KPI visual dashboard — KPI cards, patient volume by department, monthly trend, workload-share donut, turnaround and positivity charts, and manager insights](dashboard.png)
 
 ## Headline KPIs
 
@@ -33,11 +33,11 @@ Turnaround and positivity are patient-weighted averages, so busy months count mo
 
 ## Files
 
-- Visual dashboard image above (also on the live portfolio)
-- Excel build described below (KPI table, charts, monthly trend and filtered data)
+- `dashboard.png` — visual dashboard (KPI cards, bar, line, donut and insight panel)
+- `excel_dashboard.xlsx` — Excel workbook: Dashboard sheet with KPI table and charts, Monthly trend sheet, and the full Data sheet with filters
 - `hospital_kpi.csv` — source dataset (month, department, patients, turnaround_hours, positivity_pct)
 
-## Power BI build
+## Power BI build guide (rebuild steps)
 
 1. **Get Data → Text/CSV** → load `hospital_kpi.csv`; in Power Query set month/patients to whole number, turnaround/positivity to decimal.
 2. Add a department dimension table and a month table; relate both to the fact table (star schema).
@@ -67,7 +67,7 @@ DIVIDE ( [Total Patients], CALCULATE ( [Total Patients], ALL ( hospital_kpi[depa
 ## Excel build
 
 - PivotTable from the Data sheet: rows = department, values = sum of patients; weighted turnaround/positivity via `SUMPRODUCT` so busy months are not under-counted.
-- KPI table with workload-share formulas, bar charts for volume and turnaround, line chart for monthly trend.
+- KPI table with workload-share formulas, bar charts for volume and turnaround, line chart for monthly trend (see `excel_dashboard.xlsx`).
 
 ## Interview talking points
 
