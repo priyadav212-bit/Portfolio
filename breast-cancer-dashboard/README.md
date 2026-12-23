@@ -6,6 +6,8 @@ An interactive diagnostic-analytics dashboard built on the UCI Breast Cancer Wis
 
 **Open the dashboard:** [`dashboard.html`](dashboard.html) — download it and open it in a browser, or view it through GitHub Pages / an HTML preview. It works like a Power BI health-data dashboard, with filters and slicer-style controls.
 
+![Breast Cancer Wisconsin visual dashboard — diagnosis pie chart, mean radius and texture bar chart, radius vs area scatter plot, radius distribution histogram](https://priyanka-yadav-portfolio-phi.vercel.app/breast-cancer-dashboard/dashboard.png)
+
 ## What it shows
 - **Overview** — diagnosis split (benign 357 / 62.7%, malignant 212 / 37.3%) and samples by tumour size band, filterable by diagnosis and size.
 - **What separates the groups** — the most discriminating cell-nucleus features (rank test on all 569 samples) and a two-feature comparison scatter. Malignant nuclei are larger and more irregular: mean radius 17.46 vs 12.15, mean area 978 vs 463.
