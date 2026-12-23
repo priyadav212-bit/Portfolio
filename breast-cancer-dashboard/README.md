@@ -15,6 +15,6 @@ Source: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnosti
 Load wdbc.csv, clean it in Power Query, then DAX: Malignant % = DIVIDE(CALCULATE(COUNTROWS(Data),Data[diagnosis]="M"),COUNTROWS(Data)); visuals KPI cards, donut diagnosis, bar mean features by diagnosis, scatter radius vs area, slicers.
 
 ## Excel dashboard
-The Excel file and dashboard image are in this folder. `excel_dashboard.xlsx` has a Dashboard sheet with the KPI table and bar chart, and a Data sheet with all 569 cases.
+[Download the Excel workbook](https://priyanka-yadav-portfolio-phi.vercel.app/breast-cancer-dashboard/excel_dashboard.xlsx) — it has a Dashboard sheet with the KPI table and bar chart, and a Data sheet with all 569 cases. The dataset CSV (`wdbc.csv`) and an interactive dashboard page (`dashboard.html`) are in this folder.
 
-![Visual dashboard](dashboard.png)
+![Breast Cancer Wisconsin visual dashboard — diagnosis pie chart, mean radius and texture bar chart, radius vs area scatter plot, radius distribution histogram](https://priyanka-yadav-portfolio-phi.vercel.app/breast-cancer-dashboard/dashboard.jpg)

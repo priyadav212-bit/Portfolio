@@ -9,5 +9,5 @@ This is a plan, not a finished dashboard. I wrote it while learning Excel and Po
 - Why: so a lab manager can see delays and resistance trends early instead of finding out late
 
 Related projects I have finished:
-1. AMR diabetic foot ulcer dashboard (based on my 96-patient thesis)
-2. Breast Cancer Wisconsin dashboard (569 cases)
+1. [AMR diabetic foot ulcer dashboard](../powerbi-amr-dashboard/) (based on my 96-patient thesis)
+2. [Breast Cancer Wisconsin dashboard](../breast-cancer-dashboard/) (569 cases)

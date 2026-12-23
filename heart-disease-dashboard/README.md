@@ -10,7 +10,7 @@ Which clinical factors show up most in patients with heart disease in this datas
 ## Where the data came from
 - **Source:** UCI Machine Learning Repository — [Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease), Cleveland subset.
 - **Size:** 303 patients, 13 clinical features + target (`num` 0–4; binarised here as disease present when `num > 0`).
-- **Files:** `heart_disease_cleveland.csv` (cleaned, labelled), `excel_dashboard.xlsx` (Dashboard + Data + README, downloadable from the live portfolio), `dashboard.jpg` (visual dashboard).
+- **Files:** `heart_disease_cleveland.csv` in this folder (cleaned, labelled); [download the Excel workbook](https://priyanka-yadav-portfolio-phi.vercel.app/heart-disease-dashboard/excel_dashboard.xlsx) (Dashboard + Data + README sheets); visual dashboard shown above.
 - This is real public research data, not made-up data. But it is old (1980s), from one centre, and these were referred patients — so I would not treat the percentages as general population risk.
 
 ## Cleaning and calculations

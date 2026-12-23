@@ -4,7 +4,7 @@ I built this to answer one simple question: *which department is overloaded, and
 
 > Please note: this is practice data I made up (12 months × 5 departments = 60 rows). It is not from any real hospital.
 
-![Hospital KPI visual dashboard — KPI cards, patient volume by department, monthly trend, workload-share donut, turnaround and positivity charts, and manager insights](dashboard.png)
+![Hospital KPI visual dashboard — KPI cards, patient volume by department, monthly trend, workload-share donut, turnaround and positivity charts, and manager insights](https://priyanka-yadav-portfolio-phi.vercel.app/hospital-kpi-dashboard/dashboard.jpg)
 
 ## The main numbers
 
@@ -31,9 +31,9 @@ I weighted turnaround and positivity by patient numbers, so a busy month counts 
 
 ## Files
 
-- `dashboard.png` — visual dashboard (KPI cards, bar, line, donut and insight panel)
-- `excel_dashboard.xlsx` — Excel workbook: Dashboard sheet with KPI table and charts, Monthly trend sheet, and the full Data sheet with filters
-- `hospital_kpi.csv` — source dataset (month, department, patients, turnaround_hours, positivity_pct)
+- Visual dashboard — shown above (KPI cards, bar, line, donut and insight panel)
+- [Download the Excel workbook](https://priyanka-yadav-portfolio-phi.vercel.app/hospital-kpi-dashboard/excel_dashboard.xlsx) — Dashboard sheet with KPI table and charts, Monthly trend sheet, and the full Data sheet with filters
+- `hospital_kpi.csv` — source dataset in this folder (month, department, patients, turnaround_hours, positivity_pct)
 
 ## If I rebuild this in Power BI
 
@@ -65,7 +65,7 @@ DIVIDE ( [Total Patients], CALCULATE ( [Total Patients], ALL ( hospital_kpi[depa
 ## How the Excel file works
 
 - A PivotTable from the Data sheet: departments in rows, patient totals as values. For turnaround and positivity I used `SUMPRODUCT` so busy months are not under-counted.
-- A KPI table with workload-share formulas, bar charts for volume and turnaround, and a line chart for the monthly trend (see `excel_dashboard.xlsx`).
+- A KPI table with workload-share formulas, bar charts for volume and turnaround, and a line chart for the monthly trend (see the [Excel workbook](https://priyanka-yadav-portfolio-phi.vercel.app/hospital-kpi-dashboard/excel_dashboard.xlsx)).
 
 ## How I would explain this in an interview
 

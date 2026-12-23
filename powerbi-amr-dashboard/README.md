@@ -7,7 +7,7 @@ Which organisms and resistance patterns should doctors keep in mind when they st
 
 ## Data
 The patient-level data here is synthetic — I made it to match my thesis results (96 patients, SSG Hospital, Vadodara): Pseudomonas 35%, Klebsiella 23%, multidrug resistance 51.4%. It is not the original patient data.
-File: `amr_dashboard_data.csv`
+File: `amr_dashboard_data.csv` in this folder. Illustrated dashboard page: [`dashboard.html`](dashboard.html).
 
 ## If I rebuild this in Power BI
 1. Get Data → Text/CSV → load `amr_dashboard_data.csv`
