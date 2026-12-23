@@ -10,7 +10,7 @@ Which clinical factors are most associated with angiographic heart disease, and 
 ## Dataset (labelled source)
 - **Source:** UCI Machine Learning Repository — [Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease), Cleveland subset.
 - **Size:** 303 patients, 13 clinical features + target (`num` 0–4; binarised here as disease present when `num > 0`).
-- **Files:** `heart_disease_cleveland.csv` (cleaned, labelled), `excel_dashboard.xlsx` (Dashboard + Data + README), `dashboard.png` (visual dashboard).
+- **Files:** `heart_disease_cleveland.csv` (cleaned, labelled), `excel_dashboard.xlsx` (Dashboard + Data + README, downloadable from the live portfolio), `dashboard.jpg` (visual dashboard).
 - This is a real public research dataset, not synthetic data. It is old (1980s), single-centre and referral-based.
 
 ## Cleaning & measures
