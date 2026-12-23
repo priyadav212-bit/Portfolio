@@ -1,15 +1,13 @@
-# Healthcare Performance Analytics Dashboard | Excel & Power BI Concepts
+# Healthcare KPI dashboard — my plan for it
 
-By Priyanka Yadav — Analysis Consultant, Life Sciences & Healthcare
+This is a plan, not a finished dashboard. I wrote it while learning Excel and Power BI, based on the kind of lab data I have actually worked with:
+- Cleaning the data and checking for odd values before using it
+- Tables I would set up: one main samples table, plus organism, date and department tables (a star schema)
+- Power BI: DAX measures for the KPIs, with slicers for department and month
+- Excel: a KPI tracker with conditional formatting; pivot tables are what I am practising
+- Numbers I would track: sample volume, positivity rate, MDR %, turnaround time, data accuracy
+- Why: so a lab manager can see delays and resistance trends early instead of finding out late
 
-Healthcare operations analytics design modelled on laboratory and clinical data (concepts and build guide; Excel/Power BI skills in progress):
-- Data preparation: cleaning, validation and anomaly checks
-- Data-model design: star schema (Fact Samples, Dim Organism, Dim Date, Dim Department)
-- Power BI build guide: DAX KPI measures, drill-downs, slicers
-- Excel: KPI tracker and conditional formatting; pivot tables in progress
-- KPIs: sample volume, positivity rate, MDR %, turnaround time, data accuracy
-- Impact framing: faster reporting, audit-ready KPI reporting, operational bottleneck visibility
-
-Projects:
-1. AMR diabetic foot ulcer dashboard (96 patients)
-2. Breast Cancer Wisconsin diagnostic dashboard (569 cases)
+Related projects I have finished:
+1. AMR diabetic foot ulcer dashboard (based on my 96-patient thesis)
+2. Breast Cancer Wisconsin dashboard (569 cases)

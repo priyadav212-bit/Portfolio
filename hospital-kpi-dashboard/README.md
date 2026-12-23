@@ -1,14 +1,12 @@
-# Hospital KPI Dashboard — Excel (Power BI Build Guide)
+# Hospital KPI dashboard — Excel practice project
 
-**By Priyanka Yadav, Analysis Consultant**
+I built this to answer one simple question: *which department is overloaded, and where would extra capacity help first?*
 
-A healthcare operations dashboard answering one manager's question: *where is patient volume creating turnaround risk, and where should capacity go first?*
-
-> Data note: synthetic practice dataset (12 months × 5 departments = 60 rows), built to demonstrate dashboard design and KPI analysis. It is not data from any real hospital.
+> Please note: this is practice data I made up (12 months × 5 departments = 60 rows). It is not from any real hospital.
 
 ![Hospital KPI visual dashboard — KPI cards, patient volume by department, monthly trend, workload-share donut, turnaround and positivity charts, and manager insights](dashboard.png)
 
-## Headline KPIs
+## The main numbers
 
 - **105,582** total patients across Microbiology, Pathology, Biochemistry, Radiology and Emergency
 - **15.3 hrs** average turnaround time (patient-weighted)
@@ -25,11 +23,11 @@ A healthcare operations dashboard answering one manager's question: *where is pa
 | Radiology | 20,082 | 19.0% | 14.0 | 25.3% |
 | Emergency | 19,079 | 18.1% | 14.2 | 22.1% |
 
-Turnaround and positivity are patient-weighted averages, so busy months count more than quiet ones.
+I weighted turnaround and positivity by patient numbers, so a busy month counts more than a quiet one. A plain average would treat March and July the same, which did not seem right.
 
-1. **Pathology is the bottleneck:** highest volume (22.5% of workload) *and* slowest turnaround (18.9 hrs vs 15.3 overall). Capacity or process improvement there moves the whole hospital's KPI.
-2. **Radiology positivity is highest (25.3%)** with mid-range turnaround (14.0 hrs) — a case-mix / referral-pattern question, not a speed problem.
-3. **Demand is seasonal:** March volume is 69% higher than July. Rostering to the annual average understaffs the peak and overstaffs the trough.
+1. **Pathology is the busiest and slowest:** most patients (22.5% of the total) and 18.9 hours turnaround against 15.3 overall. If I could add capacity in one place, it would be there.
+2. **Radiology has the highest positivity (25.3%)** but normal turnaround (14.0 hrs). That looks like a different kind of patient coming in, not a speed problem.
+3. **March is much busier than July** (69% more patients). Planning staff on the yearly average would leave March short.
 
 ## Files
 
@@ -37,7 +35,7 @@ Turnaround and positivity are patient-weighted averages, so busy months count mo
 - `excel_dashboard.xlsx` — Excel workbook: Dashboard sheet with KPI table and charts, Monthly trend sheet, and the full Data sheet with filters
 - `hospital_kpi.csv` — source dataset (month, department, patients, turnaround_hours, positivity_pct)
 
-## Power BI build guide (rebuild steps)
+## If I rebuild this in Power BI
 
 1. **Get Data → Text/CSV** → load `hospital_kpi.csv`; in Power Query set month/patients to whole number, turnaround/positivity to decimal.
 2. Add a department dimension table and a month table; relate both to the fact table (star schema).
@@ -64,13 +62,13 @@ DIVIDE ( [Total Patients], CALCULATE ( [Total Patients], ALL ( hospital_kpi[depa
 
 4. Visuals: KPI cards (total patients, turnaround, positivity), clustered bar (volume by department), line (monthly trend), donut (workload share), bar (turnaround and positivity by department), slicers for department and month.
 
-## Excel build
+## How the Excel file works
 
-- PivotTable from the Data sheet: rows = department, values = sum of patients; weighted turnaround/positivity via `SUMPRODUCT` so busy months are not under-counted.
-- KPI table with workload-share formulas, bar charts for volume and turnaround, line chart for monthly trend (see `excel_dashboard.xlsx`).
+- A PivotTable from the Data sheet: departments in rows, patient totals as values. For turnaround and positivity I used `SUMPRODUCT` so busy months are not under-counted.
+- A KPI table with workload-share formulas, bar charts for volume and turnaround, and a line chart for the monthly trend (see `excel_dashboard.xlsx`).
 
-## Interview talking points
+## How I would explain this in an interview
 
-- Why patient-weighted averages instead of simple averages for turnaround and positivity.
-- How the dashboard separates a *capacity* problem (Pathology: volume + slow TAT) from a *case-mix* signal (Radiology: high positivity, normal TAT).
-- What I would add with real data: target/threshold lines for TAT, drill-down by test type, and alerts when a department crosses its TAT target — moving from a passive dashboard to a decision tool.
+- Why I weighted the averages by patient numbers instead of taking a simple average.
+- How the charts separate two different problems: Pathology has too much volume and slow turnaround, while Radiology just has more positive results with normal turnaround.
+- What I would add with real hospital data: a target line for turnaround time, a break-down by test type, and a flag when a department goes past its target.
